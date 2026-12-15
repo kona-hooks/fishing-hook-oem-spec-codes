@@ -1,0 +1,50 @@
+{
+  "schema_version": "2026.1",
+  "publisher": "JiangXi KONA Industrial Co., Ltd.",
+  "canonical_url": "https://www.konacn.com/news/kona-2026-oem-fishing-hook-specification-codes-p1-p11-e1-e11-f1-f9-guide/",
+  "license": "CC-BY-4.0",
+  "groups": {
+    "points": [
+      { "code": "P1", "name": "Needle Point", "category": "Chemical Conical", "typical_use": "Standard all-round penetration speed and tip longevity" },
+      { "code": "P2", "name": "Barbless Needle", "category": "Barbless", "typical_use": "Catch-and-release fisheries and competition fly/trout hooks" },
+      { "code": "P3", "name": "Micro Barb", "category": "Micro-Barbed", "typical_use": "Low-resistance hookset with minimal fish injury" },
+      { "code": "P4", "name": "Beak", "category": "Inward Point", "typical_use": "Gravel and rock-bottom resistance; circle/octopus profiles" },
+      { "code": "P5", "name": "Reversed", "category": "Offset Left/Right", "typical_use": "Offset bend for bait presentation and lip-corner hooksets" },
+      { "code": "P6", "name": "Kirbed", "category": "Offset Opposite", "typical_use": "Opposite offset bend for traditional bait and sea rigs" },
+      { "code": "P7", "name": "Pressing Blade", "category": "Cutting & Pressing", "typical_use": "Flat-forged triangular penetration for bony predator jaws" },
+      { "code": "P8", "name": "Pressing Delta", "category": "Cutting & Pressing", "typical_use": "Three-sided delta edge for heavy saltwater and predator lures" },
+      { "code": "P9", "name": "Cutting Blade", "category": "Cutting & Pressing", "typical_use": "Knife-edge cutting profile for hard-mouthed species" },
+      { "code": "P10", "name": "Hand Grinded", "category": "Big-Game Specialty", "typical_use": "Hand-finished heavy-wire offshore and big-game points" },
+      { "code": "P11", "name": "Multistage", "category": "Cutting & Pressing", "typical_use": "Multi-stage tapered point for high-load hooksets" }
+    ],
+    "eyes": [
+      { "code": "E1", "name": "Flatted", "category": "Traditional Spade", "typical_use": "Snelled match, pole, and Asian freshwater bait rigs" },
+      { "code": "E2", "name": "Groove", "category": "Traditional Spade", "typical_use": "Grooved snell retention for thin mono/fluorocarbon leaders" },
+      { "code": "E3", "name": "Butterfly", "category": "Traditional Spade", "typical_use": "Expanded spade head for extra snell knot security" },
+      { "code": "E4", "name": "Logo Head", "category": "Custom OEM Head", "typical_use": "Custom brand stamping on flattened head surfaces" },
+      { "code": "E5", "name": "Ringed", "category": "Standard Eye", "typical_use": "Upright closed ring for general lure, sea, and bait rigging" },
+      { "code": "E6", "name": "Down Eye", "category": "Angled Eye", "typical_use": "Fly tying, nymph, and jig head downturn alignment" },
+      { "code": "E7", "name": "Up Eye", "category": "Angled Eye", "typical_use": "Snelled octopus, salmon, and live-bait rigs" },
+      { "code": "E8", "name": "Open Ring", "category": "Specialty Eye", "typical_use": "Automated lure/split-ring assembly before final closing" },
+      { "code": "E9", "name": "Double Treble Eye", "category": "Specialty Eye", "typical_use": "Heavy treble and double-hook lure rigging" },
+      { "code": "E10", "name": "Oblong", "category": "Specialty Eye", "typical_use": "Inline single hook swaps on hardbait split rings" },
+      { "code": "E11", "name": "Spring Eye", "category": "Specialty Eye", "typical_use": "Swimbait spiral keeper heads for soft plastics" }
+    ],
+    "shanks": [
+      { "code": "S1", "name": "Forged Shank", "category": "Structural Forging", "typical_use": "Lateral flank flattening to increase unbending strength" },
+      { "code": "S2", "name": "1-Slice Baitholder", "category": "Bait Retention", "typical_use": "Single rear shank barb for live/cut bait retention" },
+      { "code": "S3", "name": "2-Slice Baitholder", "category": "Bait Retention", "typical_use": "Dual rear shank barbs for secure worm and saltwater bait rigging" }
+    ],
+    "finishes": [
+      { "code": "F1", "short_code": "BN", "name": "Black Nickel", "typical_use": "Universal sleek dark finish for bass worms, Chinu, and circle hooks" },
+      { "code": "F2", "short_code": "NI", "name": "Nickel", "typical_use": "Bright corrosion-resistant freshwater and light coastal finish" },
+      { "code": "F3", "short_code": "BT", "name": "Bright Tin", "typical_use": "Heavy-duty saltwater rust protection on treble and offshore hooks" },
+      { "code": "F4", "short_code": "MT", "name": "Mat Tin", "typical_use": "Low-glare saltwater tin plating for marine jigging and sea rigs" },
+      { "code": "F5", "short_code": "GL", "name": "Gold", "typical_use": "High-visibility bait, shrimp/sabiki, and trout rigs" },
+      { "code": "F6", "short_code": "OB", "name": "Oil Black", "typical_use": "Dark traditional finish for freshwater and multi-purpose hooks" },
+      { "code": "F7", "short_code": "BR", "name": "Bronze", "typical_use": "Classic dry fly, nymph, and traditional freshwater patterns" },
+      { "code": "F8", "short_code": "PS", "name": "Perma Steel", "typical_use": "Heavy-duty marine corrosion shield for saltwater and pelagic hooks" },
+      { "code": "F9", "short_code": "TE", "name": "PTFE / Teflon Non-Stick", "typical_use": "Low-friction, zero-glare stealth coating for carp and pressured fish" }
+    ]
+  }
+}
