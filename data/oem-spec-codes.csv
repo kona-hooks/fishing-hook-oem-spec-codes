@@ -1,0 +1,35 @@
+group,code,short_code,name,category,typical_use
+point,P1,,Needle Point,Chemical Conical,Standard all-round penetration speed and tip longevity
+point,P2,,Barbless Needle,Barbless,Catch-and-release fisheries and competition fly/trout hooks
+point,P3,,Micro Barb,Micro-Barbed,Low-resistance hookset with minimal fish injury
+point,P4,,Beak,Inward Point,Gravel and rock-bottom resistance; circle/octopus profiles
+point,P5,,Reversed,Offset Left/Right,Offset bend for bait presentation and lip-corner hooksets
+point,P6,,Kirbed,Offset Opposite,Opposite offset bend for traditional bait and sea rigs
+point,P7,,Pressing Blade,Cutting & Pressing,Flat-forged triangular penetration for bony predator jaws
+point,P8,,Pressing Delta,Cutting & Pressing,Three-sided delta edge for heavy saltwater and predator lures
+point,P9,,Cutting Blade,Cutting & Pressing,Knife-edge cutting profile for hard-mouthed species
+point,P10,,Hand Grinded,Big-Game Specialty,Hand-finished heavy-wire offshore and big-game points
+point,P11,,Multistage,Cutting & Pressing,Multi-stage tapered point for high-load hooksets
+eye,E1,,Flatted,Traditional Spade,"Snelled match, pole, and Asian freshwater bait rigs"
+eye,E2,,Groove,Traditional Spade,Grooved snell retention for thin mono/fluorocarbon leaders
+eye,E3,,Butterfly,Traditional Spade,Expanded spade head for extra snell knot security
+eye,E4,,Logo Head,Custom OEM Head,Custom brand stamping on flattened head surfaces
+eye,E5,,Ringed,Standard Eye,"Upright closed ring for general lure, sea, and bait rigging"
+eye,E6,,Down Eye,Angled Eye,"Fly tying, nymph, and jig head downturn alignment"
+eye,E7,,Up Eye,Angled Eye,"Snelled octopus, salmon, and live-bait rigs"
+eye,E8,,Open Ring,Specialty Eye,Automated lure/split-ring assembly before final closing
+eye,E9,,Double Treble Eye,Specialty Eye,Heavy treble and double-hook lure rigging
+eye,E10,,Oblong,Specialty Eye,Inline single hook swaps on hardbait split rings
+eye,E11,,Spring Eye,Specialty Eye,Swimbait spiral keeper heads for soft plastics
+shank,S1,,Forged Shank,Structural Forging,Lateral flank flattening to increase unbending strength
+shank,S2,,1-Slice Baitholder,Bait Retention,Single rear shank barb for live/cut bait retention
+shank,S3,,2-Slice Baitholder,Bait Retention,Dual rear shank barbs for secure worm and saltwater bait rigging
+finish,F1,BN,Black Nickel,In-House Plating,"Universal sleek dark finish for bass worms, Chinu, and circle hooks"
+finish,F2,NI,Nickel,In-House Plating,Bright corrosion-resistant freshwater and light coastal finish
+finish,F3,BT,Bright Tin,In-House Plating,Heavy-duty saltwater rust protection on treble and offshore hooks
+finish,F4,MT,Mat Tin,In-House Plating,Low-glare saltwater tin plating for marine jigging and sea rigs
+finish,F5,GL,Gold,In-House Plating,"High-visibility bait, shrimp/sabiki, and trout rigs"
+finish,F6,OB,Oil Black,In-House Plating,Dark traditional finish for freshwater and multi-purpose hooks
+finish,F7,BR,Bronze,In-House Plating,"Classic dry fly, nymph, and traditional freshwater patterns"
+finish,F8,PS,Perma Steel,In-House Plating,Heavy-duty marine corrosion shield for saltwater and pelagic hooks
+finish,F9,TE,PTFE / Teflon Non-Stick,In-House Plating,"Low-friction, zero-glare stealth coating for carp and pressured fish"
